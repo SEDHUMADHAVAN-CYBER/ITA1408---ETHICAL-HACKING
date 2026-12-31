@@ -1,0 +1,181 @@
+﻿SENTRIX WEBRECON V3 REPORT
+==========================
+Target: vstudy.com
+Date: 12/31/2026 09:35:07
+
+FINDINGS
+--------
+[Informational] DNS | A | 99.83.224.181
+[Informational] DNS | A | 166.117.53.61
+[Informational] DNS | AAAA | vstudy.com
+[Informational] DNS | MX | .
+[Informational] DNS | NS | ns1.afternic.com
+[Informational] DNS | NS | ns2.afternic.com
+[Informational] DNS | TXT | v=spf1 -all
+[Informational] DNS | CNAME | vstudy.com
+[Informational] DNS | SOA | vstudy.com
+[Informational] DNS | SOA | 97.74.98.69
+[Informational] DNS | SOA | 2603:5:2126::45
+[Informational] DNS | SRV | vstudy.com
+[Informational] IP | IP Address | 99.83.224.181
+[Informational] IP | Reverse DNS | ab6e8851a7824faf8.awsglobalaccelerator.com
+[Informational] IP | IP Address | 166.117.53.61
+[Informational] IP | Reverse DNS | ab6e8851a7824faf8.awsglobalaccelerator.com
+[Informational] Subdomain | www.vstudy.com | 99.83.224.181
+[Informational] Subdomain | mail.vstudy.com | 166.117.53.61
+[Informational] Subdomain | ftp.vstudy.com | 166.117.53.61
+[Informational] Subdomain | admin.vstudy.com | 99.83.224.181
+[Informational] Subdomain | api.vstudy.com | 99.83.224.181
+[Informational] Subdomain | dev.vstudy.com | 166.117.53.61
+[Informational] Subdomain | test.vstudy.com | 99.83.224.181
+[Informational] Subdomain | staging.vstudy.com | 99.83.224.181
+[Informational] Subdomain | portal.vstudy.com | 166.117.53.61
+[Informational] Subdomain | blog.vstudy.com | 166.117.53.61
+[Informational] Subdomain | shop.vstudy.com | 166.117.53.61
+[Informational] Subdomain | app.vstudy.com | 99.83.224.181
+[Informational] Subdomain | cdn.vstudy.com | 99.83.224.181
+[Informational] Subdomain | static.vstudy.com | 166.117.53.61
+[Informational] Subdomain | assets.vstudy.com | 99.83.224.181
+[Informational] Subdomain | support.vstudy.com | 99.83.224.181
+[Informational] Subdomain | help.vstudy.com | 166.117.53.61
+[Informational] Subdomain | docs.vstudy.com | 166.117.53.61
+[Informational] Subdomain | status.vstudy.com | 99.83.224.181
+[Informational] Subdomain | dashboard.vstudy.com | 166.117.53.61
+[Informational] Subdomain | auth.vstudy.com | 166.117.53.61
+[Informational] Subdomain | login.vstudy.com | 99.83.224.181
+[Informational] Subdomain | secure.vstudy.com | 99.83.224.181
+[Informational] Subdomain | vpn.vstudy.com | 166.117.53.61
+[Informational] Subdomain | remote.vstudy.com | 99.83.224.181
+[Informational] Subdomain | cloud.vstudy.com | 166.117.53.61
+[Informational] Subdomain | webmail.vstudy.com | 99.83.224.181
+[Informational] Subdomain | smtp.vstudy.com | 166.117.53.61
+[Informational] Subdomain | imap.vstudy.com | 99.83.224.181
+[Informational] Subdomain | pop.vstudy.com | 166.117.53.61
+[Informational] Subdomain | ns1.vstudy.com | 99.83.224.181
+[Informational] Subdomain | ns2.vstudy.com | 99.83.224.181
+[Informational] Subdomain | git.vstudy.com | 99.83.224.181
+[Informational] Subdomain | gitlab.vstudy.com | 166.117.53.61
+[Informational] Subdomain | jenkins.vstudy.com | 166.117.53.61
+[Informational] Subdomain | ci.vstudy.com | 99.83.224.181
+[Informational] Subdomain | build.vstudy.com | 166.117.53.61
+[Informational] Subdomain | demo.vstudy.com | 166.117.53.61
+[Informational] Subdomain | beta.vstudy.com | 166.117.53.61
+[Informational] Subdomain | alpha.vstudy.com | 99.83.224.181
+[Informational] Subdomain | mobile.vstudy.com | 99.83.224.181
+[Informational] Subdomain | internal.vstudy.com | 166.117.53.61
+[Informational] Subdomain | server.vstudy.com | 99.83.224.181
+[Informational] Subdomain | database.vstudy.com | 99.83.224.181
+[Informational] Subdomain | db.vstudy.com | 99.83.224.181
+[Informational] Subdomain | monitor.vstudy.com | 166.117.53.61
+[Informational] Subdomain | grafana.vstudy.com | 166.117.53.61
+[Informational] Subdomain | kibana.vstudy.com | 166.117.53.61
+[Informational] Subdomain | search.vstudy.com | 166.117.53.61
+[Informational] Subdomain | files.vstudy.com | 99.83.224.181
+[Informational] Subdomain | upload.vstudy.com | 166.117.53.61
+[Informational] Subdomain | download.vstudy.com | 99.83.224.181
+[Informational] Subdomain | media.vstudy.com | 99.83.224.181
+[Informational] Subdomain | images.vstudy.com | 166.117.53.61
+[Informational] Subdomain | video.vstudy.com | 99.83.224.181
+[Informational] Subdomain | news.vstudy.com | 166.117.53.61
+[Informational] Subdomain | community.vstudy.com | 166.117.53.61
+[Informational] Subdomain | forum.vstudy.com | 166.117.53.61
+[Informational] Subdomain | members.vstudy.com | 99.83.224.181
+[Informational] Subdomain | account.vstudy.com | 166.117.53.61
+[Informational] Subdomain | payment.vstudy.com | 166.117.53.61
+[Informational] Subdomain | billing.vstudy.com | 99.83.224.181
+[Informational] Subdomain | checkout.vstudy.com | 99.83.224.181
+[Informational] Subdomain | store.vstudy.com | 99.83.224.181
+[Informational] Subdomain | crm.vstudy.com | 166.117.53.61
+[Informational] Subdomain | erp.vstudy.com | 166.117.53.61
+[Informational] Subdomain | hr.vstudy.com | 166.117.53.61
+[Informational] Subdomain | careers.vstudy.com | 99.83.224.181
+[Informational] Subdomain | jobs.vstudy.com | 166.117.53.61
+[Informational] Subdomain | analytics.vstudy.com | 99.83.224.181
+[Informational] Subdomain | metrics.vstudy.com | 99.83.224.181
+[Informational] Subdomain | reports.vstudy.com | 99.83.224.181
+[Informational] Subdomain | sandbox.vstudy.com | 99.83.224.181
+[Informational] Subdomain | preview.vstudy.com | 99.83.224.181
+[Informational] Subdomain | edge.vstudy.com | 99.83.224.181
+[Informational] Subdomain | gateway.vstudy.com | 99.83.224.181
+[Informational] Subdomain | proxy.vstudy.com | 166.117.53.61
+[Informational] Subdomain | sso.vstudy.com | 99.83.224.181
+[Informational] Subdomain | identity.vstudy.com | 99.83.224.181
+[Informational] Subdomain | oauth.vstudy.com | 166.117.53.61
+[Informational] Subdomain | config.vstudy.com | 166.117.53.61
+[Informational] Subdomain | developer.vstudy.com | 99.83.224.181
+[Informational] Subdomain | wiki.vstudy.com | 166.117.53.61
+[Informational] Subdomain | helpdesk.vstudy.com | 166.117.53.61
+[Informational] Subdomain | api-dev.vstudy.com | 99.83.224.181
+[Informational] Subdomain | api-test.vstudy.com | 99.83.224.181
+[Informational] Subdomain | api-staging.vstudy.com | 99.83.224.181
+[Informational] Subdomain | old.vstudy.com | 166.117.53.61
+[Informational] Subdomain | legacy.vstudy.com | 166.117.53.61
+[Informational] Subdomain | archive.vstudy.com | 166.117.53.61
+[Informational] Subdomain | dev-api.vstudy.com | 166.117.53.61
+[Informational] Subdomain | uat.vstudy.com | 99.83.224.181
+[Informational] Subdomain | preprod.vstudy.com | 166.117.53.61
+[Informational] Subdomain | training.vstudy.com | 99.83.224.181
+[Informational] Subdomain | intranet.vstudy.com | 166.117.53.61
+[Informational] Subdomain | extranet.vstudy.com | 99.83.224.181
+[Informational] Subdomain | partners.vstudy.com | 166.117.53.61
+[Informational] Subdomain | customer.vstudy.com | 166.117.53.61
+[Informational] Subdomain | customers.vstudy.com | 166.117.53.61
+[Informational] Subdomain | service.vstudy.com | 99.83.224.181
+[Informational] Subdomain | services.vstudy.com | 99.83.224.181
+[Informational] Subdomain | web.vstudy.com | 99.83.224.181
+[Informational] Subdomain | webapp.vstudy.com | 99.83.224.181
+[Informational] Subdomain | webmail.vstudy.com | 99.83.224.181
+[Informational] Subdomain | email.vstudy.com | 99.83.224.181
+[Informational] Subdomain | exchange.vstudy.com | 99.83.224.181
+[Informational] Subdomain | mx.vstudy.com | 166.117.53.61
+[Informational] Subdomain | mx1.vstudy.com | 166.117.53.61
+[Informational] Subdomain | mx2.vstudy.com | 166.117.53.61
+[Informational] Subdomain | autodiscover.vstudy.com | 99.83.224.181
+[Informational] Subdomain | autoconfig.vstudy.com | 99.83.224.181
+[Informational] Subdomain | origin.vstudy.com | 166.117.53.61
+[Informational] Subdomain | assets-cdn.vstudy.com | 166.117.53.61
+[Informational] Subdomain | images-cdn.vstudy.com | 99.83.224.181
+[Informational] Subdomain | static-cdn.vstudy.com | 166.117.53.61
+[Informational] Subdomain | shop-api.vstudy.com | 99.83.224.181
+[Informational] Subdomain | payment-api.vstudy.com | 99.83.224.181
+[Informational] Subdomain | mobile-api.vstudy.com | 99.83.224.181
+[Informational] Subdomain | account-api.vstudy.com | 99.83.224.181
+[Informational] Subdomain | identity-api.vstudy.com | 99.83.224.181
+[Informational] Subdomain | auth-api.vstudy.com | 99.83.224.181
+[Informational] HTTP | Status | 200
+[Informational] HTTP | Response Time | 142 ms
+[Low] Security Header | Strict-Transport-Security | Not detected
+[Low] Security Header | Content-Security-Policy | Not detected
+[Low] Security Header | X-Frame-Options | Not detected
+[Low] Security Header | X-Content-Type-Options | Not detected
+[Low] Security Header | Referrer-Policy | Not detected
+[Low] Security Header | Permissions-Policy | Not detected
+[Low] Security Header | Cross-Origin-Opener-Policy | Not detected
+[Low] Security Header | Cross-Origin-Resource-Policy | Not detected
+[Low] Security Header | Cross-Origin-Embedder-Policy | Not detected
+[Informational] TLS | Certificate Days Remaining | 40
+[Informational] Web Page | https://vstudy.com | HTTP 200
+[Informational] Email Security | SPF | v=spf1 -all
+[Informational] Email Security | SPF | v=spf1 -all
+[Informational] API | /openapi.json | HTTP 200
+[Informational] API | /swagger.json | HTTP 200
+[Informational] API | /swagger | HTTP 200
+[Informational] API | /api-docs | HTTP 200
+[Informational] API | /redoc | HTTP 200
+[Informational] API | /graphql | HTTP 200
+[Informational] API | /api | HTTP 200
+[Informational] Public Resource | /robots.txt | HTTP 200
+[Informational] Public Resource | /sitemap.xml | HTTP 200
+[Informational] Public Resource | /sitemap_index.xml | HTTP 200
+[Informational] Public Resource | /security.txt | HTTP 200
+[Informational] Public Resource | /.well-known/security.txt | HTTP 200
+[Informational] Public Resource | /humans.txt | HTTP 200
+[Informational] Public Resource | /ads.txt | HTTP 200
+[Informational] Public Resource | /manifest.json | HTTP 200
+
+DISCOVERED PAGES
+----------------
+200 | https://vstudy.com
+
+DISCOVERED ENDPOINTS
+-------------------

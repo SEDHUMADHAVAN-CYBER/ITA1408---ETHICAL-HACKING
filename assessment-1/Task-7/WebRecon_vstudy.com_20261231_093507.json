@@ -1,0 +1,1491 @@
+﻿{
+    "Tool":  "SENTRIX WEBRECON V3",
+    "Target":  "vstudy.com",
+    "BaseURL":  "https://vstudy.com",
+    "ScanStarted":  "2026-12-31T09:34:22.6609046+05:30",
+    "ScanCompleted":  "2026-12-31T09:35:07.0175784+05:30",
+    "Duration":  "00:00:44.3566738",
+    "Summary":  {
+                    "Findings":  167,
+                    "Pages":  1,
+                    "Endpoints":  0,
+                    "Technologies":  0,
+                    "Domains":  121
+                },
+    "Findings":  [
+                     {
+                         "Timestamp":  "2026-12-31T09:34:28.8177301+05:30",
+                         "Category":  "DNS",
+                         "Name":  "A",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:28.8211089+05:30",
+                         "Category":  "DNS",
+                         "Name":  "A",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:29.0098845+05:30",
+                         "Category":  "DNS",
+                         "Name":  "AAAA",
+                         "Value":  "vstudy.com",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:29.2476720+05:30",
+                         "Category":  "DNS",
+                         "Name":  "MX",
+                         "Value":  ".",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:29.3521926+05:30",
+                         "Category":  "DNS",
+                         "Name":  "NS",
+                         "Value":  "ns1.afternic.com",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:29.3562188+05:30",
+                         "Category":  "DNS",
+                         "Name":  "NS",
+                         "Value":  "ns2.afternic.com",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:29.4822661+05:30",
+                         "Category":  "DNS",
+                         "Name":  "TXT",
+                         "Value":  "v=spf1 -all",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:29.5784021+05:30",
+                         "Category":  "DNS",
+                         "Name":  "CNAME",
+                         "Value":  "vstudy.com",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:29.6800261+05:30",
+                         "Category":  "DNS",
+                         "Name":  "SOA",
+                         "Value":  "vstudy.com",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:29.6845326+05:30",
+                         "Category":  "DNS",
+                         "Name":  "SOA",
+                         "Value":  "97.74.98.69",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:29.6869902+05:30",
+                         "Category":  "DNS",
+                         "Name":  "SOA",
+                         "Value":  "2603:5:2126::45",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:29.8127454+05:30",
+                         "Category":  "DNS",
+                         "Name":  "SRV",
+                         "Value":  "vstudy.com",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:29.8324876+05:30",
+                         "Category":  "IP",
+                         "Name":  "IP Address",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:29.9367459+05:30",
+                         "Category":  "IP",
+                         "Name":  "Reverse DNS",
+                         "Value":  "ab6e8851a7824faf8.awsglobalaccelerator.com",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:29.9413930+05:30",
+                         "Category":  "IP",
+                         "Name":  "IP Address",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:29.9969933+05:30",
+                         "Category":  "IP",
+                         "Name":  "Reverse DNS",
+                         "Value":  "ab6e8851a7824faf8.awsglobalaccelerator.com",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:30.4359817+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "www.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:30.5585111+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "mail.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:30.6864148+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "ftp.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:30.8152916+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "admin.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:30.9494171+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "api.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:31.2023319+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "dev.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:31.3321558+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "test.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:31.4601543+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "staging.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:31.5881857+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "portal.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:31.9082472+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "blog.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:32.0908357+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "shop.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:32.2382199+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "app.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:32.3538531+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "cdn.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:32.4758086+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "static.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:32.9096477+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "assets.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:33.1134239+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "support.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:33.2453713+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "help.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:33.3629268+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "docs.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:33.5015414+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "status.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:33.7558314+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "dashboard.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:34.1903616+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "auth.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:34.3853632+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "login.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:34.4988221+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "secure.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:34.6114334+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "vpn.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:35.0103047+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "remote.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:35.2079699+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "cloud.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:35.3933310+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "webmail.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:35.7451954+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "smtp.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:36.1187404+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "imap.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:36.2412191+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "pop.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:36.5374596+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "ns1.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:36.7152387+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "ns2.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:36.8496993+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "git.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:37.2005021+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "gitlab.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:37.3349578+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "jenkins.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:37.4598662+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "ci.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:37.6517525+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "build.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:37.7870131+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "demo.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:37.9035361+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "beta.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:38.0299203+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "alpha.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:38.2247871+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "mobile.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:38.3611954+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "internal.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:38.4770075+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "server.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:38.6284717+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "database.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:38.7434721+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "db.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:39.0715990+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "monitor.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:39.2507201+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "grafana.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:39.3707005+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "kibana.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:39.4952240+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "search.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:39.6165491+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "files.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:39.7392077+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "upload.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:40.5849189+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "download.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:40.7134946+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "media.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:41.2506678+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "images.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:41.6545811+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "video.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:42.0144598+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "news.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:42.1270075+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "community.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:42.2592493+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "forum.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:42.3842273+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "members.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:42.7358750+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "account.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:42.8871103+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "payment.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:43.0992583+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "billing.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:43.2478420+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "checkout.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:43.7555942+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "store.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:44.2170366+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "crm.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:44.3387014+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "erp.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:44.6841156+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "hr.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:44.8289780+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "careers.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:45.1855839+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "jobs.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:45.3906195+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "analytics.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:45.8263349+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "metrics.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:45.9750823+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "reports.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:46.3208429+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "sandbox.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:46.4627384+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "preview.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:46.6070366+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "edge.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:46.8537805+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "gateway.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:46.9655620+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "proxy.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:47.3170580+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "sso.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:48.4643519+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "identity.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:48.6232170+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "oauth.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:48.7682574+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "config.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:48.8832434+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "developer.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:49.0501954+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "wiki.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:49.1795037+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "helpdesk.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:49.3186356+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "api-dev.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:49.4261931+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "api-test.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:49.5536256+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "api-staging.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:49.8980069+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "old.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:50.0338759+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "legacy.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:50.4552325+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "archive.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:51.0970992+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "dev-api.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:51.4787460+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "uat.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:51.6839047+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "preprod.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:51.7968914+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "training.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:52.1569801+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "intranet.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:52.2725461+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "extranet.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:52.5578656+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "partners.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:52.7894417+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "customer.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:52.9738504+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "customers.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:53.4308094+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "service.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:53.6467718+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "services.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:53.7924165+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "web.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:54.1464015+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "webapp.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:54.1701849+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "webmail.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:54.3041892+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "email.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:54.6866940+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "exchange.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:54.8576153+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "mx.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:55.0449911+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "mx1.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:55.4732168+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "mx2.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:55.9824839+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "autodiscover.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:56.1475342+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "autoconfig.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:56.4960694+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "origin.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:56.7533254+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "assets-cdn.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:56.8769557+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "images-cdn.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:57.0130324+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "static-cdn.vstudy.com",
+                         "Value":  "166.117.53.61",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:57.1437693+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "shop-api.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:57.2660427+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "payment-api.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:57.5032323+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "mobile-api.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:57.6192174+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "account-api.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:57.7462106+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "identity-api.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:57.8719657+05:30",
+                         "Category":  "Subdomain",
+                         "Name":  "auth-api.vstudy.com",
+                         "Value":  "99.83.224.181",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:58.0303521+05:30",
+                         "Category":  "HTTP",
+                         "Name":  "Status",
+                         "Value":  "200",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:34:58.0339980+05:30",
+                         "Category":  "HTTP",
+                         "Name":  "Response Time",
+                         "Value":  "142 ms",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:35:03.4658525+05:30",
+                         "Category":  "Security Header",
+                         "Name":  "Strict-Transport-Security",
+                         "Value":  "Not detected",
+                         "Severity":  "Low",
+                         "Description":  "Header not observed in this response. Review applicability."
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:35:03.4703668+05:30",
+                         "Category":  "Security Header",
+                         "Name":  "Content-Security-Policy",
+                         "Value":  "Not detected",
+                         "Severity":  "Low",
+                         "Description":  "Header not observed in this response. Review applicability."
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:35:03.4724090+05:30",
+                         "Category":  "Security Header",
+                         "Name":  "X-Frame-Options",
+                         "Value":  "Not detected",
+                         "Severity":  "Low",
+                         "Description":  "Header not observed in this response. Review applicability."
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:35:03.4754251+05:30",
+                         "Category":  "Security Header",
+                         "Name":  "X-Content-Type-Options",
+                         "Value":  "Not detected",
+                         "Severity":  "Low",
+                         "Description":  "Header not observed in this response. Review applicability."
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:35:03.4779350+05:30",
+                         "Category":  "Security Header",
+                         "Name":  "Referrer-Policy",
+                         "Value":  "Not detected",
+                         "Severity":  "Low",
+                         "Description":  "Header not observed in this response. Review applicability."
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:35:03.4815805+05:30",
+                         "Category":  "Security Header",
+                         "Name":  "Permissions-Policy",
+                         "Value":  "Not detected",
+                         "Severity":  "Low",
+                         "Description":  "Header not observed in this response. Review applicability."
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:35:03.4836904+05:30",
+                         "Category":  "Security Header",
+                         "Name":  "Cross-Origin-Opener-Policy",
+                         "Value":  "Not detected",
+                         "Severity":  "Low",
+                         "Description":  "Header not observed in this response. Review applicability."
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:35:03.4876136+05:30",
+                         "Category":  "Security Header",
+                         "Name":  "Cross-Origin-Resource-Policy",
+                         "Value":  "Not detected",
+                         "Severity":  "Low",
+                         "Description":  "Header not observed in this response. Review applicability."
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:35:03.4897110+05:30",
+                         "Category":  "Security Header",
+                         "Name":  "Cross-Origin-Embedder-Policy",
+                         "Value":  "Not detected",
+                         "Severity":  "Low",
+                         "Description":  "Header not observed in this response. Review applicability."
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:35:03.6381852+05:30",
+                         "Category":  "TLS",
+                         "Name":  "Certificate Days Remaining",
+                         "Value":  "40",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:35:03.8694162+05:30",
+                         "Category":  "Web Page",
+                         "Name":  "https://vstudy.com",
+                         "Value":  "HTTP 200",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:35:04.7976766+05:30",
+                         "Category":  "Email Security",
+                         "Name":  "SPF",
+                         "Value":  "v=spf1 -all",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:35:06.0846891+05:30",
+                         "Category":  "Email Security",
+                         "Name":  "SPF",
+                         "Value":  "v=spf1 -all",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:35:06.1363889+05:30",
+                         "Category":  "API",
+                         "Name":  "/openapi.json",
+                         "Value":  "HTTP 200",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:35:06.1754350+05:30",
+                         "Category":  "API",
+                         "Name":  "/swagger.json",
+                         "Value":  "HTTP 200",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:35:06.2260331+05:30",
+                         "Category":  "API",
+                         "Name":  "/swagger",
+                         "Value":  "HTTP 200",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:35:06.2601917+05:30",
+                         "Category":  "API",
+                         "Name":  "/api-docs",
+                         "Value":  "HTTP 200",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:35:06.3216844+05:30",
+                         "Category":  "API",
+                         "Name":  "/redoc",
+                         "Value":  "HTTP 200",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:35:06.3778346+05:30",
+                         "Category":  "API",
+                         "Name":  "/graphql",
+                         "Value":  "HTTP 200",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:35:06.4560269+05:30",
+                         "Category":  "API",
+                         "Name":  "/api",
+                         "Value":  "HTTP 200",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:35:06.5474817+05:30",
+                         "Category":  "Public Resource",
+                         "Name":  "/robots.txt",
+                         "Value":  "HTTP 200",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:35:06.5845993+05:30",
+                         "Category":  "Public Resource",
+                         "Name":  "/sitemap.xml",
+                         "Value":  "HTTP 200",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:35:06.6273691+05:30",
+                         "Category":  "Public Resource",
+                         "Name":  "/sitemap_index.xml",
+                         "Value":  "HTTP 200",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:35:06.6614148+05:30",
+                         "Category":  "Public Resource",
+                         "Name":  "/security.txt",
+                         "Value":  "HTTP 200",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:35:06.7063213+05:30",
+                         "Category":  "Public Resource",
+                         "Name":  "/.well-known/security.txt",
+                         "Value":  "HTTP 200",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:35:06.7526612+05:30",
+                         "Category":  "Public Resource",
+                         "Name":  "/humans.txt",
+                         "Value":  "HTTP 200",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:35:06.7896334+05:30",
+                         "Category":  "Public Resource",
+                         "Name":  "/ads.txt",
+                         "Value":  "HTTP 200",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     },
+                     {
+                         "Timestamp":  "2026-12-31T09:35:06.8377134+05:30",
+                         "Category":  "Public Resource",
+                         "Name":  "/manifest.json",
+                         "Value":  "HTTP 200",
+                         "Severity":  "Informational",
+                         "Description":  ""
+                     }
+                 ],
+    "Pages":  [
+                  {
+                      "URL":  "https://vstudy.com",
+                      "FinalURL":  "https://vstudy.com/",
+                      "Status":  200,
+                      "Size":  114,
+                      "ResponseTime":  31,
+                      "Depth":  0
+                  }
+              ],
+    "Endpoints":  [
+
+                  ],
+    "Technologies":  [
+
+                     ],
+    "Domains":  [
+                    "www.vstudy.com",
+                    "mail.vstudy.com",
+                    "ftp.vstudy.com",
+                    "admin.vstudy.com",
+                    "api.vstudy.com",
+                    "dev.vstudy.com",
+                    "test.vstudy.com",
+                    "staging.vstudy.com",
+                    "portal.vstudy.com",
+                    "blog.vstudy.com",
+                    "shop.vstudy.com",
+                    "app.vstudy.com",
+                    "cdn.vstudy.com",
+                    "static.vstudy.com",
+                    "assets.vstudy.com",
+                    "support.vstudy.com",
+                    "help.vstudy.com",
+                    "docs.vstudy.com",
+                    "status.vstudy.com",
+                    "dashboard.vstudy.com",
+                    "auth.vstudy.com",
+                    "login.vstudy.com",
+                    "secure.vstudy.com",
+                    "vpn.vstudy.com",
+                    "remote.vstudy.com",
+                    "cloud.vstudy.com",
+                    "webmail.vstudy.com",
+                    "smtp.vstudy.com",
+                    "imap.vstudy.com",
+                    "pop.vstudy.com",
+                    "ns1.vstudy.com",
+                    "ns2.vstudy.com",
+                    "git.vstudy.com",
+                    "gitlab.vstudy.com",
+                    "jenkins.vstudy.com",
+                    "ci.vstudy.com",
+                    "build.vstudy.com",
+                    "demo.vstudy.com",
+                    "beta.vstudy.com",
+                    "alpha.vstudy.com",
+                    "mobile.vstudy.com",
+                    "internal.vstudy.com",
+                    "server.vstudy.com",
+                    "database.vstudy.com",
+                    "db.vstudy.com",
+                    "monitor.vstudy.com",
+                    "grafana.vstudy.com",
+                    "kibana.vstudy.com",
+                    "search.vstudy.com",
+                    "files.vstudy.com",
+                    "upload.vstudy.com",
+                    "download.vstudy.com",
+                    "media.vstudy.com",
+                    "images.vstudy.com",
+                    "video.vstudy.com",
+                    "news.vstudy.com",
+                    "community.vstudy.com",
+                    "forum.vstudy.com",
+                    "members.vstudy.com",
+                    "account.vstudy.com",
+                    "payment.vstudy.com",
+                    "billing.vstudy.com",
+                    "checkout.vstudy.com",
+                    "store.vstudy.com",
+                    "crm.vstudy.com",
+                    "erp.vstudy.com",
+                    "hr.vstudy.com",
+                    "careers.vstudy.com",
+                    "jobs.vstudy.com",
+                    "analytics.vstudy.com",
+                    "metrics.vstudy.com",
+                    "reports.vstudy.com",
+                    "sandbox.vstudy.com",
+                    "preview.vstudy.com",
+                    "edge.vstudy.com",
+                    "gateway.vstudy.com",
+                    "proxy.vstudy.com",
+                    "sso.vstudy.com",
+                    "identity.vstudy.com",
+                    "oauth.vstudy.com",
+                    "config.vstudy.com",
+                    "developer.vstudy.com",
+                    "wiki.vstudy.com",
+                    "helpdesk.vstudy.com",
+                    "api-dev.vstudy.com",
+                    "api-test.vstudy.com",
+                    "api-staging.vstudy.com",
+                    "old.vstudy.com",
+                    "legacy.vstudy.com",
+                    "archive.vstudy.com",
+                    "dev-api.vstudy.com",
+                    "uat.vstudy.com",
+                    "preprod.vstudy.com",
+                    "training.vstudy.com",
+                    "intranet.vstudy.com",
+                    "extranet.vstudy.com",
+                    "partners.vstudy.com",
+                    "customer.vstudy.com",
+                    "customers.vstudy.com",
+                    "service.vstudy.com",
+                    "services.vstudy.com",
+                    "web.vstudy.com",
+                    "webapp.vstudy.com",
+                    "email.vstudy.com",
+                    "exchange.vstudy.com",
+                    "mx.vstudy.com",
+                    "mx1.vstudy.com",
+                    "mx2.vstudy.com",
+                    "autodiscover.vstudy.com",
+                    "autoconfig.vstudy.com",
+                    "origin.vstudy.com",
+                    "assets-cdn.vstudy.com",
+                    "images-cdn.vstudy.com",
+                    "static-cdn.vstudy.com",
+                    "shop-api.vstudy.com",
+                    "payment-api.vstudy.com",
+                    "mobile-api.vstudy.com",
+                    "account-api.vstudy.com",
+                    "identity-api.vstudy.com",
+                    "auth-api.vstudy.com"
+                ]
+}
