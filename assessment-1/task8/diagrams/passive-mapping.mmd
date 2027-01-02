@@ -1,0 +1,13 @@
+flowchart LR
+    C["Passive collector<br/>ARP/mDNS/NetBIOS/DHCP"]
+    LAN["Lab broadcast domain"]
+    L["Linux target"]
+    W["Windows target"]
+    P["Web application"]
+    D["DNS/file-share"]
+
+    C -. observes .-> LAN
+    LAN --- L
+    LAN --- W
+    LAN --- P
+    LAN --- D

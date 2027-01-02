@@ -1,0 +1,13 @@
+flowchart TB
+    SUB["Authorized host-only/internal lab subnet<br/>192.168.56.0/24"]
+    K["Kali<br/>192.168.56.10"]
+    L["Linux: SSH/FTP/HTTP — verify"]
+    W["Windows: SMB/RDP — verify"]
+    P["Web: HTTP/HTTPS — verify"]
+    D["DNS/File-share: DNS/SMB — verify"]
+
+    SUB --> K
+    SUB --> L
+    SUB --> W
+    SUB --> P
+    SUB --> D
