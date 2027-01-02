@@ -10,6 +10,7 @@ This assignment folder contains Task 1 materials for the SentryCare hospital-net
 ## Contents
 
 - [`task-1/`](task-1/README.md) — Task 1 report, rules-of-engagement template, audit checklist, example result calculations, and lab-only inventory pipeline.
+- [`task8/`](task8/README.md) — Task 8 topology and attack-surface mapping report, lab-safe collection script, diagrams, and evidence register.
 
 ## Submission status
 

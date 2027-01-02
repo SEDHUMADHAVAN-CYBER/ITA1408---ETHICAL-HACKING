@@ -1,0 +1,30 @@
+SentryCare Task 8 — Independent VM Ground Truth
+
+IMPORTANT: Replace every value below from the actual lab. Do not copy this file as
+measured evidence. No SentryCare or third-party system was assessed.
+
+Lab platform:
+Hypervisor:
+Network mode: host-only or internal
+Approved CIDR:
+Approved time window:
+Kali/MAPPER IP:
+Linux target IP:
+Windows target IP:
+Web application IP:
+DNS/file-share IP:
+
+VM name | IP address | OS/build | NIC | VM network | Listener evidence
+---------|------------|----------|-----|------------|-----------------
+Kali | | | | |
+Linux | | | | |
+Windows | | | | |
+Web | | | | |
+DNS/file share | | | | |
+
+Isolation verification:
+- no bridged adapter:
+- no NAT adapter:
+- no route to production:
+- VM host firewall:
+- host-routing result:

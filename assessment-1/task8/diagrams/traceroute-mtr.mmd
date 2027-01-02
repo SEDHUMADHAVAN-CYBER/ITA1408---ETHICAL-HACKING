@@ -1,0 +1,13 @@
+flowchart LR
+    K["Kali<br/>192.168.56.10"]
+    R["Lab router/gateway<br/>record verified gateway"]
+    L["Linux target<br/>192.168.56.20"]
+    W["Windows target<br/>192.168.56.30"]
+    P["Web application<br/>192.168.56.40"]
+    D["DNS/file-share<br/>192.168.56.50"]
+
+    K --> R
+    R --> L
+    R --> W
+    R --> P
+    R --> D
